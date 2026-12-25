@@ -1,0 +1,14 @@
+{
+  "cred_file": "",
+  "sheet_url": "",
+  "folder_url": "",
+  "delete_from_master": false,
+  "freeze_master_summary": true,
+  "inherit_permissions": true,
+  "naming_mode": "orig",
+  "custom_name": "",
+  "batch_folder_url": "",
+  "batch_delete": false,
+  "batch_freeze_summary": true,
+  "batch_inherit_permissions": true
+}
